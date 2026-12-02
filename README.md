@@ -108,4 +108,4 @@ gtkwave wdt_sim.vcd
 **Gowravam Sandeep Kumar**  
 * B.Tech in Electrical and Electronics Engineering (EEE), RGUKT Srikakulam  
 * Focus Areas: Digital VLSI Design, RTL Verification, FPGA Prototyping, and Embedded Systems  
-* Portfolio: [sites.google.com/view/sandeepgowravam](https://sites.google.com/view/sandeepgowravam)
+* Portfolio: [Sandeep Gowravam](sandeep-gowravam.vercel.app)
